@@ -1,6 +1,6 @@
 ---
 name: quote-follow-up
-description: Sorts a service company's unanswered quotes into who to call first and drafts a short text and email for each. Drafts only. Use for "follow up on my open quotes".
+description: Sorts a service company's unanswered quotes into who to call first and drafts a text and email for each. Use for "follow up on my quotes" or "show me the quote follow-up sample".
 ---
 
 # Follow up on open quotes
@@ -68,4 +68,4 @@ If the owner asks for a change ("only the call list", "make them more casual", "
 
 ## Try it with the sample
 
-If the owner says "try the sample" or "show me how it works", read `sample-open-quotes.md` beside this file and work from it, treating 2026-11-30 as today. Say it is a made-up company.
+If the owner says "show me the quote follow-up sample", "try the sample" or "show me how it works", read `sample-open-quotes.md` beside this file and work from it, treating 2026-11-30 as today. Say it is a made-up company.

@@ -1,6 +1,6 @@
 ---
 name: homeowner-update
-description: Writes a builder's weekly update email to the homeowner from pasted job notes: done, next, what they must decide by when. Drafts only. Use for "write the homeowner update".
+description: Writes a builder's Friday update email to the homeowner from pasted job notes. Drafts only. Use for "write the homeowner update" or "show me the homeowner update sample".
 ---
 
 # Weekly homeowner update
@@ -82,4 +82,4 @@ If the builder asks for a change ("shorter", "don't mention the inspection", "mo
 
 ## Try it with the sample
 
-If the builder says "try the sample" or "show me how it works", read `sample-week.md` beside this file and write the update from it, using the date it gives as today. Say it is a made-up job.
+If the builder says "show me the homeowner update sample", "try the sample" or "show me how it works", read `sample-week.md` beside this file and write the update from it, using the date it gives as today. Say it is a made-up job.

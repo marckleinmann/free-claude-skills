@@ -47,7 +47,7 @@ You need Claude. No GitHub account and no Terminal.
 1. Download [homeowner-update.zip](https://github.com/marckleinmann/free-claude-skills/releases/latest/download/homeowner-update.zip). Keep it zipped.
 2. In Claude, click your name, then **Settings**, then **Capabilities**. Turn on **Code execution and file creation** if it is off.
 3. Go to **Customize**, then **Skills**. Click **+**, then **Create skill**, then **Upload a skill**, and pick the .zip.
-4. Start a new chat and type **try the sample**.
+4. Start a new chat and type **show me the homeowner update sample**.
 
 **Option 2: add the catalog (Pro, Max, Team or Enterprise)**
 
@@ -59,7 +59,7 @@ You need Claude. No GitHub account and no Terminal.
    ```
 
 3. Click **Add** next to the **homeowner-update** skill.
-4. Start a new chat and type **try the sample**.
+4. Start a new chat and type **show me the homeowner update sample**.
 
 Both work in a normal chat, in the Claude desktop app and at claude.ai.
 
