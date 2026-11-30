@@ -32,7 +32,7 @@ You need Claude. No GitHub account and no Terminal.
    https://github.com/marckleinmann/free-claude-skills
    ```
 
-3. Click **Add** next to the skill you want.
+3. The catalog opens with all three skills. Click **+** next to each skill you want (it shows "Add" and the skill's name when you point at it). Each skill is added on its own.
 4. Start a new chat and type the skill's sample line, for example **use the homeowner update skill on its sample**.
 
 Both work in a normal chat, in the Claude desktop app and at claude.ai.

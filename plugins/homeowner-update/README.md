@@ -58,7 +58,7 @@ You need Claude. No GitHub account and no Terminal.
    https://github.com/marckleinmann/free-claude-skills
    ```
 
-3. Click **Add** next to the **homeowner-update** skill.
+3. The catalog opens with all three skills. Click **+** next to **Homeowner update** (it shows "Add" and the skill's name when you point at it). Add any of the other two the same way.
 4. Start a new chat and type **use the homeowner update skill on its sample**.
 
 Both work in a normal chat, in the Claude desktop app and at claude.ai.
