@@ -21,7 +21,7 @@ You need Claude. No GitHub account and no Terminal.
 1. Download the skill's .zip from the [Releases page](https://github.com/marckleinmann/free-claude-skills/releases/latest). Keep it zipped.
 2. In Claude, click your name, then **Settings**, then **Capabilities**. Turn on **Code execution and file creation** if it is off.
 3. Go to **Customize**, then **Skills**. Click **+**, then **Create skill**, then **Upload a skill**, and pick the .zip.
-4. Start a new chat and type the skill's sample line, for example **show me the homeowner update sample**.
+4. Start a new chat and type the skill's sample line, for example **use the homeowner update skill on its sample**.
 
 **Option 2: add the catalog (Pro, Max, Team or Enterprise)**
 
@@ -33,13 +33,13 @@ You need Claude. No GitHub account and no Terminal.
    ```
 
 3. Click **Add** next to the skill you want.
-4. Start a new chat and type the skill's sample line, for example **show me the homeowner update sample**.
+4. Start a new chat and type the skill's sample line, for example **use the homeowner update skill on its sample**.
 
 Both work in a normal chat, in the Claude desktop app and at claude.ai.
 
 ## Try it first
 
-Every skill comes with a made-up example. After you install one, start a new chat and type its sample line: **show me the homeowner update sample**, **show me the seller update sample** or **show me the quote follow-up sample**. You'll see what it does before you use your own notes.
+Every skill comes with a made-up example. After you install one, start a new chat and type its sample line: **use the homeowner update skill on its sample**, **use the seller update skill on its sample** or **use the quote follow-up skill on its sample**. You'll see what it does before you use your own notes.
 
 ## Questions
 

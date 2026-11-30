@@ -46,7 +46,7 @@ You need Claude. No GitHub account and no Terminal.
 1. Download [seller-update.zip](https://github.com/marckleinmann/free-claude-skills/releases/latest/download/seller-update.zip). Keep it zipped.
 2. In Claude, click your name, then **Settings**, then **Capabilities**. Turn on **Code execution and file creation** if it is off.
 3. Go to **Customize**, then **Skills**. Click **+**, then **Create skill**, then **Upload a skill**, and pick the .zip.
-4. Start a new chat and type **show me the seller update sample**.
+4. Start a new chat and type **use the seller update skill on its sample**.
 
 **Option 2: add the catalog (Pro, Max, Team or Enterprise)**
 
@@ -58,7 +58,7 @@ You need Claude. No GitHub account and no Terminal.
    ```
 
 3. Click **Add** next to the **seller-update** skill.
-4. Start a new chat and type **show me the seller update sample**.
+4. Start a new chat and type **use the seller update skill on its sample**.
 
 Both work in a normal chat, in the Claude desktop app and at claude.ai.
 

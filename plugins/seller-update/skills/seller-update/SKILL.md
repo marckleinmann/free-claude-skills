@@ -1,6 +1,6 @@
 ---
 name: seller-update
-description: Writes a real estate agent's weekly update email to a seller from showing feedback. Drafts only. Use for "write the seller update" or "show me the seller update sample".
+description: Writes a real estate agent's weekly update email to a seller from showing feedback. Drafts only. Use for "write the seller update" or "use the seller update skill on its sample".
 ---
 
 # Weekly seller update
@@ -84,4 +84,4 @@ If the agent asks for a change ("shorter", "warmer", "leave out the views"), rew
 
 ## Try it with the sample
 
-If the agent says "show me the seller update sample", "try the sample" or "show me how it works", read `sample-listing-week.md` beside this file and write the update from it. Say it is a made-up listing.
+If the agent says "use the seller update skill on its sample", "try the sample" or "show me how it works", read `sample-listing-week.md` beside this file and write the update from it. Say it is a made-up listing.
