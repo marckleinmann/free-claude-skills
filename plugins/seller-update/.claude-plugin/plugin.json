@@ -1,0 +1,15 @@
+{
+  "name": "seller-update",
+  "version": "1.0.0",
+  "description": "Seller update, by Praxis. Turns a real estate agent's week of showing feedback into the weekly update email to the seller. Free.",
+  "author": {
+    "name": "Praxis",
+    "url": "https://www.praxisatwork.com"
+  },
+  "homepage": "https://github.com/marckleinmann/free-claude-skills/tree/main/plugins/seller-update",
+  "license": "MIT",
+  "keywords": [
+    "free",
+    "praxis"
+  ]
+}

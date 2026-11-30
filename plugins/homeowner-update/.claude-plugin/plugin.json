@@ -1,0 +1,15 @@
+{
+  "name": "homeowner-update",
+  "version": "1.0.0",
+  "description": "Homeowner update, by Praxis. Turns a builder's week of job notes into the Friday update email to the homeowner. Free.",
+  "author": {
+    "name": "Praxis",
+    "url": "https://www.praxisatwork.com"
+  },
+  "homepage": "https://github.com/marckleinmann/free-claude-skills/tree/main/plugins/homeowner-update",
+  "license": "MIT",
+  "keywords": [
+    "free",
+    "praxis"
+  ]
+}
