@@ -1,6 +1,6 @@
 {
   "name": "homeowner-update",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Homeowner update, by Praxis. Turns a builder's week of job notes into the Friday update email to the homeowner. Free.",
   "author": {
     "name": "Praxis",

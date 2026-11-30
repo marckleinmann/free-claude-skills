@@ -6,26 +6,26 @@
   },
   "metadata": {
     "description": "Free Claude skills from Praxis for builders, real estate agents and home service companies.",
-    "version": "1.0.0"
+    "version": "1.0.1"
   },
   "plugins": [
     {
       "name": "homeowner-update",
       "source": "./plugins/homeowner-update",
       "description": "Homeowner update, by Praxis. Turns a builder's week of job notes into the Friday update email to the homeowner. Free.",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "seller-update",
       "source": "./plugins/seller-update",
       "description": "Seller update, by Praxis. Turns a real estate agent's week of showing feedback into the weekly update email to the seller. Free.",
-      "version": "1.0.0"
+      "version": "1.0.1"
     },
     {
       "name": "quote-follow-up",
       "source": "./plugins/quote-follow-up",
       "description": "Quote follow-up, by Praxis. Sorts a service company's unanswered quotes into who to call first and writes a short text and email for each. Free.",
-      "version": "1.0.0"
+      "version": "1.0.1"
     }
   ]
 }
