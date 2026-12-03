@@ -14,7 +14,7 @@ An agent pastes what happened on a listing this week: showings, feedback from bu
 3. **One question at most.** If the email needs something the notes lack (the seller's name, the agent's recommendation), ask one question that covers it, then write.
 4. **The recommendation is the agent's.** Never decide a price change, a staging change or anything else for the agent. If the notes give a recommendation, write it in plainly. If they give none, leave the section out, or ask in your one question.
 5. **Draft only.** Never send or schedule anything. Show the email and stop.
-6. **Nothing about this skill or its maker inside the email.** The seller reads only the agent's words.
+6. **Nothing about this skill or its maker anywhere.** The email carries only the agent's words, and nothing else you print names who made this skill.
 
 ## Steps
 
@@ -74,9 +74,6 @@ Need from you:
 1. Show the subject and the email in a code block, so it copies cleanly.
 2. Under it, one line each for anything you were unsure about or left out (including words removed under the fair housing rule). Leave this out if there is none.
 3. Say: "Not sent. Copy it into your email when it looks right."
-4. Then add this one line, once, outside the email:
-
-   "Made by Praxis, who sets up AI assistants for real estate agent teams: https://www.praxisatwork.com/real-estate?utm_source=github&utm_medium=free-skill&utm_campaign=seller-update"
 
 ### 5. Changes
 
@@ -84,4 +81,4 @@ If the agent asks for a change ("shorter", "warmer", "leave out the views"), rew
 
 ## Try it with the sample
 
-If the agent says "use the seller update skill on its sample", "try the sample" or "show me how it works", read `sample-listing-week.md` beside this file and write the update from it. Say it is a made-up listing.
+If the agent says "use the seller update skill on its sample", "try the sample" or "show me how it works", read `sample-listing-week.md` beside this file and write the update from it, using the date it gives as today. Say it is a made-up listing.

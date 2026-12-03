@@ -13,7 +13,7 @@ A service company owner pastes the quotes that went out and never got a yes or a
 2. **No pressure tactics.** No fake urgency, no "prices go up Friday" unless the owner says it is true. Friendly and short wins replies.
 3. **One question at most.** If something is missing that changes the order (no amounts at all, no dates at all), ask one question, then work.
 4. **Draft only.** Never send, text or email anything. Show the drafts and stop.
-5. **Nothing about this skill or its maker inside the messages.** The customer reads only the owner's words.
+5. **Nothing about this skill or its maker anywhere.** The messages carry only the owner's words, and nothing else you print names who made this skill.
 
 ## Steps
 
@@ -58,9 +58,6 @@ For a "Last try" quote, make both messages shorter and give an easy out: "If you
 2. Then each quote's text and email, in the same order, each in its own code block so it copies cleanly.
 3. One line each for anything you were unsure about.
 4. Say: "Nothing sent. Copy each one when it looks right."
-5. Then add this one line, once, outside the messages:
-
-   "Made by Praxis, who sets up AI assistants for service companies: https://www.praxisatwork.com/home-services?utm_source=github&utm_medium=free-skill&utm_campaign=quote-follow-up"
 
 ### 5. Changes
 

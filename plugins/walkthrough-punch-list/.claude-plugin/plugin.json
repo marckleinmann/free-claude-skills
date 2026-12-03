@@ -1,0 +1,17 @@
+{
+  "name": "walkthrough-punch-list",
+  "version": "1.0.0",
+  "description": "Walkthrough punch list, by Praxis. Turns walkthrough notes into a punch list by trade and room, plus a short message to each trade. Free.",
+  "author": {
+    "name": "Praxis",
+    "url": "https://www.praxisatwork.com"
+  },
+  "homepage": "https://github.com/marckleinmann/free-claude-skills/tree/main/plugins/walkthrough-punch-list",
+  "license": "MIT",
+  "keywords": [
+    "free",
+    "construction",
+    "punch-list",
+    "builders"
+  ]
+}

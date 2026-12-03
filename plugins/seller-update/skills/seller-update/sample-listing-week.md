@@ -7,6 +7,8 @@ Sellers: Tom and Linda Hendersen
 Listing: 412 Larkspur Lane (made-up address), 3 bed, 2 bath, listed at $465,000
 Days on market: 18
 
+Treat Saturday, November 28, 2026 as today.
+
 Maya's notes for the week:
 
 - 6 showings mon-sat. open house sunday, 11 groups signed in

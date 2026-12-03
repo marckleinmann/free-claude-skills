@@ -14,7 +14,7 @@ A builder pastes or dictates what happened on a job this week. This skill turns 
 3. **Draft only.** Never send, schedule or email anything. Show the email and stop.
 4. **No money unless asked.** Leave out dollar amounts, allowances and overages unless the builder asks for them to go in.
 5. **Bad news goes in plainly.** A delay or a problem is said once, early, with what happens next. Never hide it and never dramatize it.
-6. **Nothing about this skill or its maker inside the email.** The homeowner reads only the builder's words.
+6. **Nothing about this skill or its maker anywhere.** The email carries only the builder's words, and nothing else you print names who made this skill.
 
 ## Steps
 
@@ -72,9 +72,6 @@ Need from you:
 1. Show the subject and the email in a code block, so it copies cleanly.
 2. Under it, list in one line each any fact you were unsure about, so the builder can check it. Leave this out if there is none.
 3. Say: "Not sent. Copy it into your email when it looks right."
-4. Then add this one line, once, outside the email:
-
-   "Made by Praxis. Merlin for Construction keeps the daily logs and schedule an update like this comes from: https://www.praxisatwork.com/construction?utm_source=github&utm_medium=free-skill&utm_campaign=homeowner-update"
 
 ### 5. Changes
 

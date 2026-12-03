@@ -6,26 +6,44 @@
   },
   "metadata": {
     "description": "Free Claude skills from Praxis for builders, real estate agents and home service companies.",
-    "version": "1.0.1"
+    "version": "1.1.0"
   },
   "plugins": [
     {
       "name": "homeowner-update",
       "source": "./plugins/homeowner-update",
       "description": "Homeowner update, by Praxis. Turns a builder's week of job notes into the Friday update email to the homeowner. Free.",
-      "version": "1.0.1"
+      "version": "1.1.0"
     },
     {
       "name": "seller-update",
       "source": "./plugins/seller-update",
       "description": "Seller update, by Praxis. Turns a real estate agent's week of showing feedback into the weekly update email to the seller. Free.",
-      "version": "1.0.1"
+      "version": "1.1.0"
     },
     {
       "name": "quote-follow-up",
       "source": "./plugins/quote-follow-up",
       "description": "Quote follow-up, by Praxis. Sorts a service company's unanswered quotes into who to call first and writes a short text and email for each. Free.",
-      "version": "1.0.1"
+      "version": "1.1.0"
+    },
+    {
+      "name": "jobsite-daily-log",
+      "source": "./plugins/jobsite-daily-log",
+      "description": "Jobsite daily log, by Praxis. Turns one day of jobsite texts or voice notes into a clean daily log, and lists what the notes are missing. Free.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "bid-leveling",
+      "source": "./plugins/bid-leveling",
+      "description": "Bid leveling, by Praxis. Lines up two or three bids for one trade item by item, quoting each bid, and flags a low bid that leaves work out. Free.",
+      "version": "1.0.0"
+    },
+    {
+      "name": "walkthrough-punch-list",
+      "source": "./plugins/walkthrough-punch-list",
+      "description": "Walkthrough punch list, by Praxis. Turns walkthrough notes into a punch list by trade and room, plus a short message to each trade. Free.",
+      "version": "1.0.0"
     }
   ]
 }
