@@ -1,15 +1,20 @@
 {
   "name": "quote-follow-up",
   "version": "1.1.0",
-  "description": "Quote follow-up, by Praxis. Sorts a service company's unanswered quotes into who to call first and writes a short text and email for each. Free.",
+  "description": "Quote follow-up. Sorts a service company's unanswered quotes into who to call first and writes a short text and email for each. Free.",
   "author": {
-    "name": "Praxis",
+    "name": "Marc Kleinmann",
     "url": "https://www.praxisatwork.com"
   },
   "homepage": "https://github.com/marckleinmann/free-claude-skills/tree/main/plugins/quote-follow-up",
+  "repository": "https://github.com/marckleinmann/free-claude-skills",
+  "privacyPolicyUrl": "https://www.praxisatwork.com/privacy",
+  "supportUrl": "https://github.com/marckleinmann/free-claude-skills/issues",
   "license": "MIT",
   "keywords": [
     "free",
-    "praxis"
+    "home-services",
+    "quotes",
+    "follow-up"
   ]
 }

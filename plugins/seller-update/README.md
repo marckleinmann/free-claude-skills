@@ -72,6 +72,6 @@ Options 1 and 2 work in a normal chat, in the Claude desktop app and at claude.a
 
 ## Who made it
 
-[Praxis](https://www.praxisatwork.com/real-estate?utm_source=github&utm_medium=free-skill&utm_campaign=seller-update). Praxis sets up AI assistants for real estate agent teams, starting with following up every lead.
+[Praxis](https://www.praxisatwork.com/real-estate?utm_source=free-skill&utm_medium=referral&utm_campaign=seller-update&utm_content=directory). Praxis sets up AI assistants for real estate agent teams, starting with following up every lead.
 
 MIT licence. All names and numbers in the example are made up.

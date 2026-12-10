@@ -1,12 +1,15 @@
 {
   "name": "bid-leveling",
   "version": "1.0.0",
-  "description": "Bid leveling, by Praxis. Lines up two or three bids for one trade item by item, quoting each bid, and flags a low bid that leaves work out. Free.",
+  "description": "Bid leveling. Lines up two or three bids for one trade item by item, quoting each bid, and flags a low bid that leaves work out. Free.",
   "author": {
-    "name": "Praxis",
+    "name": "Marc Kleinmann",
     "url": "https://www.praxisatwork.com"
   },
   "homepage": "https://github.com/marckleinmann/free-claude-skills/tree/main/plugins/bid-leveling",
+  "repository": "https://github.com/marckleinmann/free-claude-skills",
+  "privacyPolicyUrl": "https://www.praxisatwork.com/privacy",
+  "supportUrl": "https://github.com/marckleinmann/free-claude-skills/issues",
   "license": "MIT",
   "keywords": [
     "free",

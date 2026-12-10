@@ -1,12 +1,15 @@
 {
   "name": "jobsite-daily-log",
   "version": "1.0.0",
-  "description": "Jobsite daily log, by Praxis. Turns one day of jobsite texts or voice notes into a clean daily log, and lists what the notes are missing. Free.",
+  "description": "Jobsite daily log. Turns one day of jobsite texts or voice notes into a clean daily log, and lists what the notes are missing. Free.",
   "author": {
-    "name": "Praxis",
+    "name": "Marc Kleinmann",
     "url": "https://www.praxisatwork.com"
   },
   "homepage": "https://github.com/marckleinmann/free-claude-skills/tree/main/plugins/jobsite-daily-log",
+  "repository": "https://github.com/marckleinmann/free-claude-skills",
+  "privacyPolicyUrl": "https://www.praxisatwork.com/privacy",
+  "supportUrl": "https://github.com/marckleinmann/free-claude-skills/issues",
   "license": "MIT",
   "keywords": [
     "free",

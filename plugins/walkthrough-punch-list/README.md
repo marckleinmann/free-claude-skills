@@ -74,6 +74,6 @@ Options 1 and 2 work in a normal chat, in the Claude desktop app and at claude.a
 
 ## Who made it
 
-[Praxis](https://www.praxisatwork.com/construction?utm_source=github&utm_medium=free-skill&utm_campaign=walkthrough-punch-list), which sets up AI assistants for builders and trades.
+[Praxis](https://www.praxisatwork.com/construction/builders?utm_source=free-skill&utm_medium=referral&utm_campaign=walkthrough-punch-list&utm_content=directory), which sets up AI assistants for builders and trades.
 
 MIT licence. All names and numbers in the example are made up.

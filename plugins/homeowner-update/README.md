@@ -73,6 +73,6 @@ Options 1 and 2 work in a normal chat, in the Claude desktop app and at claude.a
 
 ## Who made it
 
-[Praxis](https://www.praxisatwork.com/construction?utm_source=github&utm_medium=free-skill&utm_campaign=homeowner-update). Praxis builds Merlin for Construction, which keeps the daily logs and schedule an update like this comes from, and handles takeoffs, bid packages, budgets and bills.
+[Praxis](https://www.praxisatwork.com/construction/builders?utm_source=free-skill&utm_medium=referral&utm_campaign=homeowner-update&utm_content=directory). Praxis builds Merlin for Construction, which keeps the daily logs and schedule an update like this comes from, and handles takeoffs, bid packages, budgets and bills.
 
 MIT licence. All names and numbers in the example are made up.

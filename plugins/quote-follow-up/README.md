@@ -61,6 +61,6 @@ Options 1 and 2 work in a normal chat, in the Claude desktop app and at claude.a
 
 ## Who made it
 
-[Praxis](https://www.praxisatwork.com/home-services?utm_source=github&utm_medium=free-skill&utm_campaign=quote-follow-up). Praxis sets up AI assistants for service companies, so quotes go out the same day.
+[Praxis](https://www.praxisatwork.com/service-companies?utm_source=free-skill&utm_medium=referral&utm_campaign=quote-follow-up&utm_content=directory). Praxis sets up AI assistants for service companies, so quotes go out the same day.
 
 MIT licence. All names and numbers in the example are made up.

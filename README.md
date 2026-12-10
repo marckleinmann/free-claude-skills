@@ -2,7 +2,7 @@
 
 Six small skills for Claude. Each one does a job you already do by hand, in a few minutes. Paste in your notes, get back something you can use the same day.
 
-They are free. Made by [Praxis](https://www.praxisatwork.com?utm_source=github&utm_medium=free-skill&utm_campaign=readme), which sets up AI assistants for builders, trades and service companies.
+They are free. Made by [Praxis](https://www.praxisatwork.com/?utm_source=free-skill&utm_medium=referral&utm_campaign=all&utm_content=readme), which sets up AI assistants for builders, trades and service companies.
 
 | Skill | Who it's for | Paste in | Get back |
 |---|---|---|---|
@@ -54,7 +54,7 @@ Every skill comes with a made-up example. After you install one, start a new cha
 
 ## Questions
 
-Open an issue on this page, or reach Praxis at [praxisatwork.com](https://www.praxisatwork.com?utm_source=github&utm_medium=free-skill&utm_campaign=readme).
+Open an issue on this page, or reach Praxis at [praxisatwork.com](https://www.praxisatwork.com/?utm_source=free-skill&utm_medium=referral&utm_campaign=all&utm_content=readme).
 
 ## Licence
 
