@@ -4,11 +4,11 @@
   "description": "Walkthrough punch list. Turns walkthrough notes into a punch list by trade and room, plus a short message to each trade. Free.",
   "author": {
     "name": "Marc Kleinmann",
-    "url": "https://www.praxisatwork.com"
+    "url": "https://www.moxleyai.com"
   },
   "homepage": "https://github.com/marckleinmann/free-claude-skills/tree/main/plugins/walkthrough-punch-list",
   "repository": "https://github.com/marckleinmann/free-claude-skills",
-  "privacyPolicyUrl": "https://www.praxisatwork.com/privacy",
+  "privacyPolicyUrl": "https://www.moxleyai.com/privacy",
   "supportUrl": "https://github.com/marckleinmann/free-claude-skills/issues",
   "license": "MIT",
   "keywords": [

@@ -4,11 +4,11 @@
   "description": "Bid leveling. Lines up two or three bids for one trade item by item, quoting each bid, and flags a low bid that leaves work out. Free.",
   "author": {
     "name": "Marc Kleinmann",
-    "url": "https://www.praxisatwork.com"
+    "url": "https://www.moxleyai.com"
   },
   "homepage": "https://github.com/marckleinmann/free-claude-skills/tree/main/plugins/bid-leveling",
   "repository": "https://github.com/marckleinmann/free-claude-skills",
-  "privacyPolicyUrl": "https://www.praxisatwork.com/privacy",
+  "privacyPolicyUrl": "https://www.moxleyai.com/privacy",
   "supportUrl": "https://github.com/marckleinmann/free-claude-skills/issues",
   "license": "MIT",
   "keywords": [

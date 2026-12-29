@@ -4,11 +4,11 @@
   "description": "Quote follow-up. Sorts a service company's unanswered quotes into who to call first and writes a short text and email for each. Free.",
   "author": {
     "name": "Marc Kleinmann",
-    "url": "https://www.praxisatwork.com"
+    "url": "https://www.moxleyai.com"
   },
   "homepage": "https://github.com/marckleinmann/free-claude-skills/tree/main/plugins/quote-follow-up",
   "repository": "https://github.com/marckleinmann/free-claude-skills",
-  "privacyPolicyUrl": "https://www.praxisatwork.com/privacy",
+  "privacyPolicyUrl": "https://www.moxleyai.com/privacy",
   "supportUrl": "https://github.com/marckleinmann/free-claude-skills/issues",
   "license": "MIT",
   "keywords": [

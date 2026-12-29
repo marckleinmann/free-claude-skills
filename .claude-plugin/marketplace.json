@@ -1,11 +1,11 @@
 {
   "name": "praxis-free-skills",
   "owner": {
-    "name": "Praxis",
-    "url": "https://www.praxisatwork.com"
+    "name": "Moxley",
+    "url": "https://www.moxleyai.com"
   },
   "metadata": {
-    "description": "Free Claude skills from Praxis for builders, real estate agents and home service companies.",
+    "description": "Free Claude skills from Moxley for builders, real estate agents and home service companies.",
     "version": "1.1.0"
   },
   "plugins": [

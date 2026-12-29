@@ -4,11 +4,11 @@
   "description": "Homeowner update. Turns a builder's week of job notes into the Friday update email to the homeowner. Free.",
   "author": {
     "name": "Marc Kleinmann",
-    "url": "https://www.praxisatwork.com"
+    "url": "https://www.moxleyai.com"
   },
   "homepage": "https://github.com/marckleinmann/free-claude-skills/tree/main/plugins/homeowner-update",
   "repository": "https://github.com/marckleinmann/free-claude-skills",
-  "privacyPolicyUrl": "https://www.praxisatwork.com/privacy",
+  "privacyPolicyUrl": "https://www.moxleyai.com/privacy",
   "supportUrl": "https://github.com/marckleinmann/free-claude-skills/issues",
   "license": "MIT",
   "keywords": [

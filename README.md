@@ -2,7 +2,7 @@
 
 Six small skills for Claude. Each one does a job you already do by hand, in a few minutes. Paste in your notes, get back something you can use the same day.
 
-They are free. Made by [Praxis](https://www.praxisatwork.com/?utm_source=free-skill&utm_medium=referral&utm_campaign=all&utm_content=readme), which sets up AI assistants for builders, trades and service companies.
+They are free. Made by [Moxley](https://www.moxleyai.com/?utm_source=free-skill&utm_medium=referral&utm_campaign=all&utm_content=readme), which sets up AI assistants for builders, trades and service companies.
 
 | Skill | Who it's for | Paste in | Get back |
 |---|---|---|---|
@@ -54,8 +54,8 @@ Every skill comes with a made-up example. After you install one, start a new cha
 
 ## Questions
 
-Open an issue on this page, or reach Praxis at [praxisatwork.com](https://www.praxisatwork.com/?utm_source=free-skill&utm_medium=referral&utm_campaign=all&utm_content=readme).
+Open an issue on this page, or reach Moxley at [moxleyai.com](https://www.moxleyai.com/?utm_source=free-skill&utm_medium=referral&utm_campaign=all&utm_content=readme).
 
 ## Licence
 
-MIT. Use them, change them, share them. "Praxis" and "Merlin" are names of Praxis (v1r2al Inc.) and are not part of the licence; see [NOTICE](NOTICE).
+MIT. Use them, change them, share them. "Moxley" is a name of v1r2al Inc. and is not part of the licence; see [NOTICE](NOTICE).
